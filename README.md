@@ -4,6 +4,12 @@ A small Flask web app where users sign up, log their height and weight, and trac
 
 **Live site:** https://nalomari.pythonanywhere.com/
 
-To run it locally:
-- pip install -r requirements.txt
-- python website.py
+## To run it locally
+
+```
+cd bmi_tracker
+pip install -r requirements.txt
+python website.py
+```
+
+Then open http://127.0.0.1:5000 in your browser.
